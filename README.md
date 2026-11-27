@@ -1,26 +1,28 @@
 # Matteo Orlandin
 
-I evaluate AI systems and build audio and visual software. My work combines technical review at Outlier with hands-on development: Python reliability checks, C++ audio processors, native macOS tools and music-driven video systems.
+I work on technical AI evaluation and agent behavior at Outlier. I also build evaluation and reliability tooling, and integrate local models, external AI services and application runtimes.
+
+My main focus is **AI evaluation and agent reliability**, followed by **agent/tool integration and autonomous workflows**. The engineering work below makes that focus concrete: current-input checks, controlled revisions, approval-bound actions, process recovery and model-driven applications.
 
 ## Selected work
 
-| Project | What I built |
-| --- | --- |
-| [Synomorph](https://github.com/Moorlaa/synomorph-showcase) | A music-driven video editor, from waveform and clip selection to background processing and MP4 export. Interface preview and a verified synthetic render. |
-| [Agent reliability lab](https://github.com/Moorlaa/agent-reliability-lab) | Executable Python work samples for safe retries, approval boundaries, numerical grading and audio delivery validation. |
-| [Audio tools](https://github.com/Moorlaa/audio-tools) | CantaMIDI V1/V2, PILC, BreathRider, RingClip, TempoGrid and Transient Lab: ten apps and plug-in products, with DSP and host verification. |
-| [Moorla visual tools](https://github.com/Moorlaa/moorla-visual-tools) | Native video editors, Recession Visual Synth and browser instruments for my audiovisual work. |
-| [QC Control & Reviewer](https://github.com/Moorlaa/evaluation-tooling-showcase) | Custom Python tooling for review evidence, input integrity and controlled revisions around external evaluation standards. |
-| [Serenify](https://github.com/Moorlaa/serenifyapp) | A team-built audiovisual web app connecting Gemini, generative visuals and procedural sound. |
+| Project | Engineering focus | Evidence to inspect |
+| --- | --- | --- |
+| [QC Control & Reviewer](https://github.com/Moorlaa/evaluation-tooling-showcase) | Custom runtime integration, evidence identity and revision-aware validation around external review standards | Software invariants, regression coverage and integration checks |
+| [Agent reliability lab](https://github.com/Moorlaa/agent-reliability-lab) | Approval-bound operations, process-level retry recovery, strict numerical grading and byte-level delivery validation | Executable contracts, fault injection, process tests and [CI](https://github.com/Moorlaa/agent-reliability-lab/actions/workflows/checks.yml) |
+| [Synomorph](https://github.com/Moorlaa/synomorph-showcase) | Local prompt refinement, external video generation and proprietary music-driven editing with image-to-image processing | Product architecture, interface preview and selected rendering checks |
+| [Audio tools](https://github.com/Moorlaa/audio-tools) | Ten apps and plug-in products: editable transcription, clipping, vocal processing and transient shaping | Native interfaces, current-source DSP checks and compiled VST3 host tests |
+| [Moorla visual tools](https://github.com/Moorlaa/moorla-visual-tools) | Native editing workflows, media preparation, reusable musical timelines and sample/frame-verified export | Timing and source-identity tests, export checks and actual interfaces |
+| [Serenify](https://github.com/Moorlaa/serenifyapp) | My Gemini integration, positive-reframing flow and assistant behavior configuration in a team-built audiovisual app | Hosted interface, contribution details and server checks |
 
-## Background
+## Engineering background
 
-At Outlier, I work on technical AI evaluation and agent behavior. My public work samples use synthetic data or my own projects; professional evaluation material stays private.
+My paid evaluation work covers technical reasoning and agent behavior. Public examples use synthetic data or my own projects; professional evaluation material stays private.
 
-I also produce music and develop audiovisual work as **Moorla**. Building tools for that practice connects signal processing, interface design and verification of the final output.
+I produce music and develop audiovisual work as **Moorla**. That practice supplies demanding software requirements: preserve manual edits, keep processor state consistent with the host, maintain a musical timeline through previews, and verify the media actually delivered. The projects span Python, C++/JUCE, Swift, JavaScript and local model inference.
 
 BSc in Energy Engineering, Politecnico di Torino. Graduate studies in Music and Acoustic Engineering at Politecnico di Milano, in progress.
 
-Available for contract work in AI evaluation, Python reliability, audio software and audiovisual engineering.
+Available for contract work in AI evaluation, reliability tooling, agent/tool integration and development of autonomous workflows.
 
 [LinkedIn](https://www.linkedin.com/in/matteo-orlandin-12414329a/)
