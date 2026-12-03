@@ -23,7 +23,7 @@ My paid evaluation work covers technical reasoning and agent behavior. Public ex
 
 I produce music and develop audiovisual work as **Moorla**. That practice supplies demanding software requirements: preserve manual edits, keep processor state consistent with the host, maintain a musical timeline through previews, and verify the media actually delivered. The projects span Python, C++/JUCE, Swift, JavaScript and local model inference.
 
-BSc in Energy Engineering, Politecnico di Torino. Graduate studies in Music and Acoustic Engineering at Politecnico di Milano, in progress.
+BSc in Energy Engineering, Politecnico di Torino. MSc studies in Computer Engineering at Politecnico di Milano, in progress.
 
 Available for contract work in AI evaluation, reliability tooling, agent/tool integration and development of autonomous workflows.
 
