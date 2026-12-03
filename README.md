@@ -6,7 +6,7 @@ I build native audio tools, video editing systems and generative media applicati
 
 As an **Outlier Super Reviewer**, I review STEM reasoning and computer use evaluation tasks, including **CUA V3** ground truths, rubrics, verifiers and agent outputs. I also build verification tools that track input identity, check evidence and detect invalid revisions.
 
-I am also the artist, vocalist and producer behind **Moorla**. That creative practice is where much of my engineering begins. I developed an **original algorithm for music timed editing and compositing**, used with RealVisXL in my historical Kaggle visual workflow, and built native tools around musical timelines and media processing. My completed music film [TSTYF](https://www.youtube.com/watch?v=NgfX6W-jX7w) shows the creative practice behind these tools.
+I am also the artist, vocalist and producer behind **Moorla**. That creative practice is where much of my engineering begins. I developed an **original algorithm for music timed editing and compositing**, used with RealVisXL in my historical Kaggle visual workflow, and built native tools around musical timelines and media processing.
 
 ## Work you can see
 
@@ -33,6 +33,8 @@ I am also the artist, vocalist and producer behind **Moorla**. That creative pra
 **Protecting edits while inference runs.** [CantaMIDI](https://github.com/Moorlaa/audio-tools/blob/main/projects/cantamidi.md) integrates local pitch inference into a native editor. Completed jobs are checked against the active take. Detected notes, manual corrections and musical projection remain distinct, so changing the key or timing preserves the user's pitch edits.
 
 **Making a video timeline survive export.** The native Kaggle workflow coordinates song frames, source frames and audio samples. Excerpts retain their position in the parent timeline; cache identity includes the source, interval and relevant configuration. Export checks inspect decoded audio and source frame correspondence, connecting the editing plan to the delivered file.
+
+Recent [local MPS/Metal profiling](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/apple-silicon-profiling.md) records SDXL image-to-image latency, with its method and limitations. These local image observations are separate from text-to-video performance and cloud economics.
 
 ## Evaluation and evidence
 
