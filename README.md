@@ -44,7 +44,7 @@ Verification records identify dates, executed paths, fixtures and untested bound
 
 Python, TypeScript/React, Node.js, Swift/SwiftUI, C++/JUCE, Metal, PyTorch/Diffusers, CUDA/MPS and FFmpeg.
 
-BSc in Energy Engineering, Politecnico di Torino. MSc studies in Computer Engineering at Politecnico di Milano, in progress.
+BSc in Energy Engineering, Politecnico di Torino. MSc studies in Music and Acoustic Engineering (LM-32 Computer Engineering) at Politecnico di Milano, in progress.
 
 Available for contract work in media software development, audio/DSP, model and service integration, AI evaluation and evaluation tooling.
 
