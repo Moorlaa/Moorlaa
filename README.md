@@ -1,54 +1,62 @@
 # Matteo Orlandin
 
-**Media software engineering · Generative AI integration · Technical AI evaluation**
+**Generative video systems and frontier AI evaluation**
 
-I build native audio tools, video editing systems and generative media applications. My work connects signal processing, model integration and application behaviour: the processing engine, the interface, the lifecycle of a job and the checks on what reaches the user.
+I build **Synomorph**, my generative video workflow, and develop **proprietary algorithms for music-timed editing, img2img processing and audiovisual composition**. My work connects creative direction, model integration and the engineering that carries a request through to a finished video.
 
-As an **Outlier Super Reviewer**, I review STEM reasoning and computer use evaluation tasks, including **CUA V3** ground truths, rubrics, verifiers and agent outputs. I also build verification tools that track input identity, check evidence and detect invalid revisions.
+As an **Outlier Super Reviewer**, I work on **benchmarks and evaluation for frontier AI models**, across expert STEM reasoning and computer use. I develop and validate ground-truth solutions, review and refine rubric criteria and scoring weights, and test automated verifiers against model and agent outputs. I contribute expert tasks, reference solutions and quality feedback to AI training and evaluation workflows.
 
-I am also the artist, vocalist and producer behind **Moorla**. That creative practice is where much of my engineering begins. I developed an **original algorithm for music timed editing and compositing**, used with RealVisXL in my audiovisual processing workflow, and built native tools around musical timelines and media processing.
+I am the artist, vocalist and producer behind **Moorla**. The visual algorithms grew from making my own audiovisual work: preserving musical timing and creative intent while controlling what changes in the image.
 
-## Work you can see
+## Synomorph and original visual processing
 
-| Generative video and original visual processing | Native audio software |
+| Before img2img | After processing and finishing |
 | --- | --- |
-| <a href="https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md"><img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg" alt="Source footage generated through Synomorph" width="400"></a><br>**Before processing**<br><a href="https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md"><img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg" alt="Result after proprietary img2img and finishing" width="400"></a><br>**After processing and finishing** | <a href="https://github.com/Moorlaa/audio-tools/blob/main/projects/ringclip.md"><img src="https://raw.githubusercontent.com/Moorlaa/audio-tools/db4075bf65f42c3d07a7425ef4f8c174055d623e/assets/ringclip.png" alt="RingClip audio processing interface" width="400"></a> |
-| Source footage generated through Synomorph, followed by my proprietary img2img and musical finishing with RealVisXL. [Source/result record](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md) and [continuous audiovisual examples](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md). | **RingClip.** Actual interface, DSP design and compiled VST3 host checks. |
+| <a href="https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md"><img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg" alt="Source footage generated through Synomorph before img2img" width="400"></a> | <a href="https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md"><img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg" alt="Result after proprietary img2img and finishing" width="400"></a> |
+
+Source footage generated through Synomorph, followed by my own img2img and musical finishing workflow using RealVisXL. [Source/result record](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md) and [three continuous audiovisual demonstrations](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md).
+
+[New native img2img source/result comparison](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/img2img-bursts.md): RealVisXL V5.0 Lightning on Apple Silicon, with the original scene visible alongside its AI burst treatment.
 
 ## Selected systems
 
-| Project | My contribution | Public evidence and access |
+| Project | My contribution | Public evidence |
 | --- | --- | --- |
-| [Audio tools](https://github.com/Moorlaa/audio-tools) | Ten apps and plug in products spanning editable transcription, clipping, vocal processing and transient shaping. Native interfaces, DSP and host integration. | [Case studies](https://github.com/Moorlaa/audio-tools/tree/main/projects) and [verification](https://github.com/Moorlaa/audio-tools/blob/main/VERIFICATION.md). Documentation and interfaces; source and builds private. |
-| [Moorla visual tools](https://github.com/Moorlaa/moorla-visual-tools) | Native editing workflows, media preparation, reusable musical timelines, GPU composition and checked export. | [Native video architecture](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/moorla-kaggle.md), [excerpts](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md) and [validation](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/validation.md). Documentation and selected media; source private. |
-| [Synomorph](https://github.com/Moorlaa/synomorph-showcase) | Creative workflow design, local prompt direction, asynchronous generation service integration and private music driven editing and image processing. | [Architecture](https://github.com/Moorlaa/synomorph-showcase/blob/main/architecture.md), [selected output](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-excerpts.md) and [renderer checks](https://github.com/Moorlaa/synomorph-showcase/blob/main/TESTING.md). Documentation and selected media; source private. |
-| [QC Control & Reviewer](https://github.com/Moorlaa/evaluation-tooling-showcase) | Custom runtime integration, evidence validation and controlled repair across revisions, preserving scope and source provenance. | [Verification record](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md). Documentation; runtime and evaluation material private. |
-| [Agent reliability lab](https://github.com/Moorlaa/agent-reliability-lab) | Synthetic work samples for approval bound operations, process retry recovery, numerical grading and byte level delivery checks. | [Contracts and verification](https://github.com/Moorlaa/agent-reliability-lab/blob/main/VERIFICATION.md) and [CI](https://github.com/Moorlaa/agent-reliability-lab/actions/workflows/checks.yml). Public source with disclosed AI assistance. |
-| [Serenify](https://github.com/Moorlaa/serenifyapp) | Model integration, positive reframing flow and assistant behaviour configuration within a student team application. | [My contribution and team credits](https://github.com/Moorlaa/serenifyapp#my-contribution), [hosted interface](https://music-therapy-app-246ba.web.app/) and public source. |
+| [Synomorph](https://github.com/Moorlaa/synomorph-showcase) | Creative workflow design, local prompt direction, asynchronous generation-service integration and proprietary music-driven editing and image processing. | [Architecture](https://github.com/Moorlaa/synomorph-showcase/blob/main/architecture.md), [source/result comparisons](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md) and [renderer checks](https://github.com/Moorlaa/synomorph-showcase/blob/main/TESTING.md). Implementation private. |
+| [Moorla visual tools](https://github.com/Moorlaa/moorla-visual-tools) | Native video applications, musical/source timeline alignment, GPU composition, diffusion integration and checked export. | [Video architecture](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/moorla-kaggle.md), [original audiovisual work](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md) and [MPS/Metal profiling](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/apple-silicon-profiling.md). Source private. |
+| [QC Control & Reviewer](https://github.com/Moorlaa/evaluation-tooling-showcase) | Custom review algorithms and runtime integration for input integrity, evidence freshness and controlled repair across revisions. | [Engineering case study](https://github.com/Moorlaa/evaluation-tooling-showcase) and [verification record](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md). Runtime and professional evaluation material private. |
+| [Agent reliability lab](https://github.com/Moorlaa/agent-reliability-lab) | Executable work samples for approval boundaries, retry recovery, numerical grading and byte-level delivery checks. | [Contracts and verification](https://github.com/Moorlaa/agent-reliability-lab/blob/main/VERIFICATION.md) and [CI](https://github.com/Moorlaa/agent-reliability-lab/actions/workflows/checks.yml). Public source, synthetic cases and disclosed AI assistance. |
+| [Audio tools](https://github.com/Moorlaa/audio-tools) | Ten apps and plug-in products spanning editable transcription, clipping, vocal processing and transient shaping. Native interfaces, DSP and host integration. | [Case studies](https://github.com/Moorlaa/audio-tools/tree/main/projects) and [verification](https://github.com/Moorlaa/audio-tools/blob/main/VERIFICATION.md). Source and builds private. |
+| [Serenify](https://github.com/Moorlaa/serenifyapp) | Model integration, positive reframing and assistant configuration within a student team application. | [My contribution and team credits](https://github.com/Moorlaa/serenifyapp#my-contribution), [hosted interface](https://music-therapy-app-246ba.web.app/) and public source. |
 
-## Three engineering problems behind the interfaces
+## Frontier AI evaluation and review tooling
 
-**Keeping audio processing aligned.** In [PILC](https://github.com/Moorlaa/audio-tools/blob/main/projects/pilc.md), oversampling and optional neural processing introduce latency. I align dry/wet, bypass and A/B paths, prepare processing state before rendering and keep host latency notification outside the audio callback.
+Professional evaluation involves more than scoring a final answer. I examine whether a task has a defensible ground truth, whether its rubric measures the intended behaviour, and whether the recorded agent actions support the result. My work includes **CUA V3** review and remediation of tasks, rubrics and verifiers. I investigate false passes, false rejections and disputed scores by tracing the output, reference solution and grading logic, then check the correction against related cases.
 
-**Protecting edits while inference runs.** [CantaMIDI](https://github.com/Moorlaa/audio-tools/blob/main/projects/cantamidi.md) integrates local pitch inference into a native editor. Completed jobs are checked against the active take. Detected notes, manual corrections and musical projection remain distinct, so changing the key or timing preserves the user's pitch edits.
+I developed **QC Control & Reviewer** to keep those checks tied to the exact input and revision. It detects changed artifact identities, stale evidence, incomplete input delivery and edits outside the declared scope. The retained local record covers **729 synthetic software regression tests** across the adapter, reviewer, repair and construction packages. [What was verified](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md).
 
-**Making a video timeline survive export.** My native video workflow coordinates song frames, source frames and audio samples. Excerpts retain their position in the parent timeline; cache identity includes the source, interval and relevant configuration. Export checks inspect decoded audio and source frame correspondence, connecting the editing plan to the delivered file.
+Professional benchmark content remains confidential. The public tooling case study describes my engineering around external evaluation definitions; the reliability lab provides separate synthetic examples with disclosed AI assistance.
 
-Recent [local MPS/Metal profiling](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/apple-silicon-profiling.md) records SDXL image-to-image latency, with its method and limitations. These local image observations are separate from text-to-video performance and cloud economics.
+## Engineering behind the video
 
-## Evaluation and evidence
+**Preserving the musical timeline.** My native video workflow coordinates song frames, source frames and audio samples. Excerpts retain their position in the parent timeline; cache identity includes the source, interval and relevant configuration. Export checks compare decoded audio and source-frame correspondence with the editing plan.
 
-Professional evaluation material stays confidential. QC Control & Reviewer documents my own integration around external evaluation definitions. The reliability lab is a separate synthetic work sample, with executable contracts, fault injection and local process tests.
+**Measuring the actual inference path.** [Local MPS/Metal profiling](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/apple-silicon-profiling.md) records RealVisXL img2img on an M3 Pro with 36 GB unified memory: **17.54 s at 1280 × 720** and **13.12 s at 1024 × 576**. Each is one synchronized inference after one warmup, excluding loading. These are local image observations, separate from video throughput and cloud costs.
 
-Verification records identify dates, executed paths, fixtures and untested boundaries. Media renderer checks, model inference experiments and compiled plug in host tests are reported separately, so each result can be read in its actual scope.
+## Native audio software
+
+<a href="https://github.com/Moorlaa/audio-tools/blob/main/projects/ringclip.md"><img src="https://raw.githubusercontent.com/Moorlaa/audio-tools/db4075bf65f42c3d07a7425ef4f8c174055d623e/assets/ringclip.png" alt="RingClip audio processing interface" width="560"></a>
+
+**RingClip:** actual interface, DSP design and compiled VST3 host checks.
+
+In [PILC](https://github.com/Moorlaa/audio-tools/blob/main/projects/pilc.md), I align dry/wet, bypass and A/B paths around oversampling and optional neural-processing latency. In [CantaMIDI](https://github.com/Moorlaa/audio-tools/blob/main/projects/cantamidi.md), local pitch inference feeds a native editor while preserving the user's corrections when key or timing changes.
 
 ## Background and contact
 
 Python, TypeScript/React, Node.js, Swift/SwiftUI, C++/JUCE, Metal, PyTorch/Diffusers, CUDA/MPS and FFmpeg.
 
-BSc in Energy Engineering, Politecnico di Torino. MSc studies in Music and Acoustic Engineering (LM-32 Computer Engineering) at Politecnico di Milano, in progress.
+BSc in Energy Engineering, Politecnico di Torino. MSc studies in Computer Engineering at Politecnico di Milano, in progress.
 
-Available for contract work in media software development, audio/DSP, model and service integration, AI evaluation and evaluation tooling.
+Available for contract work in generative media, AI evaluation and tooling, model/service integration and audio/DSP.
 
-[LinkedIn](https://www.linkedin.com/in/matteo-orlandin-12414329a/)
-
+[Email](mailto:mattesell372@gmail.com)  [LinkedIn](https://www.linkedin.com/in/matteo-orlandin-12414329a/)
