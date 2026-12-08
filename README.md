@@ -1,10 +1,12 @@
 # Matteo Orlandin
 
-**Generative video systems and frontier AI evaluation**
+**Frontier AI evaluation, agent reliability and generative video systems**
+
+As an **Outlier L10 Super Reviewer**, I work on **benchmarks and evaluation for frontier AI models**, across expert STEM reasoning, software development and computer use in Linux. My responsibilities include **final QC, task remediation and contributor calibration**. I develop and validate ground truth solutions, review and refine rubric criteria and scoring weights, and test automated verifiers against model and agent outputs. I contribute expert tasks, reference solutions and quality feedback to AI training and evaluation workflows.
+
+I use blind, independent checks from the original sources and test rubrics against both valid alternatives and plausible wrong outputs. I check whether low scores reflect genuine task difficulty or defects in the grading.
 
 I build **Synomorph**, my generative video system, and develop **proprietary algorithms for edits timed to music, img2img processing and audiovisual composition**. My work connects creative direction, model integration and the engineering that carries a request through to a finished video.
-
-As an **Outlier Super Reviewer**, I work on **benchmarks and evaluation for frontier AI models**, across expert STEM reasoning and computer use. I develop and validate ground truth solutions, review and refine rubric criteria and scoring weights, and test automated verifiers against model and agent outputs. I contribute expert tasks, reference solutions and quality feedback to AI training and evaluation workflows.
 
 I am the artist, vocalist and producer behind **Moorla**. The visual algorithms grew from making my own audiovisual work: preserving musical timing and creative intent while controlling what changes in the image.
 
