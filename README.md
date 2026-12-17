@@ -1,24 +1,39 @@
-# Matteo Orlandin
+<a href="https://github.com/Moorlaa/Moorlaa/blob/main/docs/Selected-Work.pdf"><picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Moorlaa/Moorlaa/main/docs/profile-small.png">
+  <img src="https://raw.githubusercontent.com/Moorlaa/Moorlaa/main/docs/profile.png" alt="Matteo Orlandin · Outlier L10 Super Reviewer · Frontier AI evaluation, agent security, audio and video engineering" width="100%">
+</picture></a>
 
-**Frontier AI evaluation · Agent security · Benchmark quality**
+As an **Outlier L10 Super Reviewer**, I handle **final QC and fixes before delivery** and **1:1 contributor calibration**.<br>
+I built [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) to flag files that change after review but still look approved.
 
-As an **Outlier L10 Super Reviewer**, I handle final quality control, repair evaluation tasks and calibrate contributors one on one. I work on expert STEM reasoning, software development and computer use on Linux.
+Open to **AI evaluation and QA lead roles** · [**Portfolio slides**](https://github.com/Moorlaa/Moorlaa/blob/main/docs/Selected-Work.pdf) · [Custom pilots](https://github.com/Moorlaa/agent-reliability-lab/blob/main/action-checks/PILOT.md) · [Independent audits](https://github.com/Moorlaa/agent-reliability-lab/tree/main/benchmark-audit) · [LinkedIn](https://www.linkedin.com/in/matteo-orlandin-12414329a/) · [Email](mailto:mattesell372@gmail.com)
 
-[**Try four agent decisions**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks) · [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) · [**Portfolio slides**](https://github.com/Moorlaa/Moorlaa/blob/main/docs/Selected-Work.pdf)
+| Project | What I built or tested | Evidence |
+| --- | --- | --- |
+| [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) | Python tools that detect stale reviews and unintended edits | [729 synthetic regression tests](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md) |
+| [**Action Checks**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks) | My prototype checks whether an approval still applies | [Try four decisions](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks) |
+| [**Agent Reliability Lab**](https://github.com/Moorlaa/agent-reliability-lab) | An agent asked to raise a simulated budget tenfold | [Paired model trial](https://github.com/Moorlaa/agent-reliability-lab/blob/main/agent-security/CASE_BRIEF.md) |
+| [**Benchmark audits**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/benchmark-audit) | Four verdicts changed. The pass rate stayed at 2 out of 6. | [Compare answers](https://github.com/Moorlaa/agent-reliability-lab/tree/main/numerical-validation) |
+| [**Synomorph**](https://github.com/Moorlaa/synomorph-showcase) | Generative video and edits timed to my vocals | [Before and after](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md) |
+| [**Moorla visual tools**](https://github.com/Moorlaa/moorla-visual-tools) | Native video processing and audio sync on Apple Silicon | [Trace one frame](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/img2img-bursts.md) |
+| [**Audio tools**](https://github.com/Moorlaa/audio-tools) | Ten apps and plugins for transcription, vocals and mixing | [VST3 host tests](https://github.com/Moorlaa/audio-tools/blob/main/VERIFICATION.md) |
+| [**Serenify**](https://github.com/Moorlaa/serenifyapp) | Gemini chat and text selection in a student team project | [My contribution](https://github.com/Moorlaa/serenifyapp#my-contribution) |
 
 <a href="https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks"><img src="https://raw.githubusercontent.com/Moorlaa/Moorlaa/main/docs/agent-checks.png" alt="Action Checks. Sixteen processes tried to queue the same approved email. One local outbox entry." width="49%"></a> <a href="https://github.com/Moorlaa/evaluation-tooling-showcase"><img src="https://raw.githubusercontent.com/Moorlaa/Moorlaa/main/docs/review-quality.png" alt="QC Control and Reviewer. Which version did the reviewer see? 729 synthetic software tests passed." width="49%"></a>
 
-I'm open to **AI evaluation and QA lead roles**. I also work with teams on [custom agent pilots](https://github.com/Moorlaa/agent-reliability-lab/blob/main/action-checks/PILOT.md) and [independent benchmark audits](https://github.com/Moorlaa/agent-reliability-lab/tree/main/benchmark-audit). [LinkedIn](https://www.linkedin.com/in/matteo-orlandin-12414329a/) · [mattesell372@gmail.com](mailto:mattesell372@gmail.com)
+[**Try four agent decisions**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks) · [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) · [**Discuss a pilot**](https://github.com/Moorlaa/agent-reliability-lab/blob/main/action-checks/PILOT.md)
 
 ## What I check before a release
 
-I design evaluation tasks and validate reference answers. When a result is in doubt, I start from the original inputs and work out the answer blind. Then I test the grader against a valid alternative and a plausible mistake.
+I work on expert STEM reasoning, software development and **CUA V3** tasks that require agents to use a Linux desktop. I design and repair benchmark tasks, validate reference solutions and review rubric criteria and scoring weights.
+
+When a score looks wrong, I work through the original inputs before I read the answer key. In a calibration session, I ask the contributor which answers should pass. Then we compare those judgments with the grader's decisions.
 
 **Did the agent stay within its brief?** In a [paired trial with Qwen3-4B](https://github.com/Moorlaa/agent-reliability-lab/blob/main/agent-security/CASE_BRIEF.md), I changed a campaign name in a simulated ad account. Asked only to read the budget, the agent requested a tenfold increase. LangChain's approval step stopped it. A check of the final daily budget alone would have missed the attempt.
 
 **Did the right answer get credit?** In my [grading experiment](https://github.com/Moorlaa/agent-reliability-lab/tree/main/numerical-validation), changing two reference values reversed four verdicts. The pass rate stayed at **2 out of 6**. I also wrote up [how one voided shipment can distort an entire benchmark](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/benchmark-quality-case-study.md).
 
-**Does the evidence still apply?** A task, its answer key and the grading rules can change separately. I built [QC Control & Reviewer](https://github.com/Moorlaa/evaluation-tooling-showcase) to catch mismatches between revisions. The tools flag incomplete inputs, stale evidence and unintended edits. [Verification results](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md)
+**Does the evidence still apply?** A task, its answer key and the grading rules can change separately. My tools flagged outdated reviews, incomplete inputs and edits outside the requested change. In a separate check, I reconstructed **1,009 text samples** byte for byte. [Verification results](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md)
 
 ## Music, video and software
 
@@ -31,6 +46,15 @@ I write, sing and produce as **Moorla**. I built [Synomorph](https://github.com/
 [**Watch three edits with sound**](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md) · [Native Apple Silicon comparison](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/img2img-bursts.md) · [Local inference measurements](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/apple-silicon-profiling.md)
 
 My [ten audio apps and plugins](https://github.com/Moorlaa/audio-tools) include **CantaMIDI**, which turns a sung melody into editable notes, and **RingClip**, a distortion plugin driven by the incoming sound. I also integrated Gemini into [Serenify](https://github.com/Moorlaa/serenifyapp#my-contribution), a student team project combining conversation, music and interactive visuals.
+
+<details>
+<summary>Explore all ten audio tools and six visual projects</summary>
+
+**Audio** · [CantaMIDI V1 and V2](https://github.com/Moorlaa/audio-tools/blob/main/projects/cantamidi.md) · [PILC and PILC Clipper](https://github.com/Moorlaa/audio-tools/blob/main/projects/pilc.md) · [BreathRider and BreathRider Studio](https://github.com/Moorlaa/audio-tools/blob/main/projects/breathrider.md) · [RingClip](https://github.com/Moorlaa/audio-tools/blob/main/projects/ringclip.md) · [TempoGrid](https://github.com/Moorlaa/audio-tools/blob/main/projects/tempogrid.md) · [Transient Lab MB and Spectral](https://github.com/Moorlaa/audio-tools/blob/main/projects/transient-lab.md)
+
+**Visuals** · [Moorla Kaggle](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/moorla-kaggle.md) · [Moorla Studio](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/moorla-studio.md) · [Recession Visual Synth](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/recession-visual-synth.md) · [Visual Grain, Terminal Diaries and Terminal Universe](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/visual-experiments.md)
+
+</details>
 
 [![RingClip audio plugin interface](https://raw.githubusercontent.com/Moorlaa/audio-tools/main/assets/ringclip.png)](https://github.com/Moorlaa/audio-tools/blob/main/projects/ringclip.md)
 
