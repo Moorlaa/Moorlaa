@@ -1,23 +1,27 @@
-<a href="https://github.com/Moorlaa/Moorlaa/blob/main/docs/Selected-Work.pdf"><picture>
+<p>
+<a href="https://github.com/Moorlaa/Moorlaa/blob/main/docs/Selected-Work.pdf">
+<picture>
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Moorlaa/Moorlaa/main/docs/profile-small.png">
   <img src="https://raw.githubusercontent.com/Moorlaa/Moorlaa/main/docs/profile.png" alt="Matteo Orlandin · Outlier L10 Super Reviewer · Frontier AI evaluation, agent security, audio and video engineering" width="100%">
-</picture></a>
+</picture>
+</a>
+</p>
 
 As an **Outlier L10 Super Reviewer**, I handle **final QC and fixes before delivery** and **1:1 contributor calibration**.<br>
-I built [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) to flag files that change after review but still look approved.
+I built [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) to flag files that change after review but still look approved. [**Portfolio slides**](https://github.com/Moorlaa/Moorlaa/blob/main/docs/Selected-Work.pdf)
 
-Open to **AI evaluation and QA lead roles** · [**Portfolio slides**](https://github.com/Moorlaa/Moorlaa/blob/main/docs/Selected-Work.pdf) · [Custom pilots](https://github.com/Moorlaa/agent-reliability-lab/blob/main/action-checks/PILOT.md) · [Independent audits](https://github.com/Moorlaa/agent-reliability-lab/tree/main/benchmark-audit) · [LinkedIn](https://www.linkedin.com/in/matteo-orlandin-12414329a/) · [Email](mailto:mattesell372@gmail.com)
+| Project | What I built or tested |
+| --- | --- |
+| [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) | My Python review tools passed [729 synthetic regression tests](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md). |
+| [**Action Checks**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks) | My prototype checks whether approval still holds. [Try four decisions](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks). |
+| [**Agent Reliability Lab**](https://github.com/Moorlaa/agent-reliability-lab) | In a [read-only trial](https://github.com/Moorlaa/agent-reliability-lab/blob/main/agent-security/CASE_BRIEF.md), an agent asked to raise a simulated budget tenfold. |
+| [**Benchmark audits**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/benchmark-audit) | [Four verdicts changed](https://github.com/Moorlaa/agent-reliability-lab/tree/main/numerical-validation). The pass rate stayed at **2 out of 6**. |
+| [**Synomorph**](https://github.com/Moorlaa/synomorph-showcase) | I direct generative video and time the edits to my vocals. [Compare frames](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md). |
+| [**Moorla visual tools**](https://github.com/Moorlaa/moorla-visual-tools) | Native video and audio sync on Apple Silicon. [Trace one frame back to its source](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/img2img-bursts.md). |
+| [**Audio tools**](https://github.com/Moorlaa/audio-tools) | Ten apps and plugins for recording, editing and mixing. [VST3 host tests](https://github.com/Moorlaa/audio-tools/blob/main/VERIFICATION.md). |
+| [**Serenify**](https://github.com/Moorlaa/serenifyapp) | I [integrated Gemini](https://github.com/Moorlaa/serenifyapp#my-contribution) into a student team's interactive music app. |
 
-| Project | What I built or tested | Evidence |
-| --- | --- | --- |
-| [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) | Python tools that detect stale reviews and unintended edits | [729 synthetic regression tests](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md) |
-| [**Action Checks**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks) | My prototype checks whether an approval still applies | [Try four decisions](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks) |
-| [**Agent Reliability Lab**](https://github.com/Moorlaa/agent-reliability-lab) | An agent asked to raise a simulated budget tenfold | [Paired model trial](https://github.com/Moorlaa/agent-reliability-lab/blob/main/agent-security/CASE_BRIEF.md) |
-| [**Benchmark audits**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/benchmark-audit) | Four verdicts changed. The pass rate stayed at 2 out of 6. | [Compare answers](https://github.com/Moorlaa/agent-reliability-lab/tree/main/numerical-validation) |
-| [**Synomorph**](https://github.com/Moorlaa/synomorph-showcase) | Generative video and edits timed to my vocals | [Before and after](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md) |
-| [**Moorla visual tools**](https://github.com/Moorlaa/moorla-visual-tools) | Native video processing and audio sync on Apple Silicon | [Trace one frame](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/img2img-bursts.md) |
-| [**Audio tools**](https://github.com/Moorlaa/audio-tools) | Ten apps and plugins for transcription, vocals and mixing | [VST3 host tests](https://github.com/Moorlaa/audio-tools/blob/main/VERIFICATION.md) |
-| [**Serenify**](https://github.com/Moorlaa/serenifyapp) | Gemini chat and text selection in a student team project | [My contribution](https://github.com/Moorlaa/serenifyapp#my-contribution) |
+Open to **AI evaluation and QA lead roles** · [Custom pilots](https://github.com/Moorlaa/agent-reliability-lab/blob/main/action-checks/PILOT.md) · [Independent audits](https://github.com/Moorlaa/agent-reliability-lab/tree/main/benchmark-audit) · [LinkedIn](https://www.linkedin.com/in/matteo-orlandin-12414329a/) · [Email](mailto:mattesell372@gmail.com)
 
 <a href="https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks"><img src="https://raw.githubusercontent.com/Moorlaa/Moorlaa/main/docs/agent-checks.png" alt="Action Checks. Sixteen processes tried to queue the same approved email. One local outbox entry." width="49%"></a> <a href="https://github.com/Moorlaa/evaluation-tooling-showcase"><img src="https://raw.githubusercontent.com/Moorlaa/Moorlaa/main/docs/review-quality.png" alt="QC Control and Reviewer. Which version did the reviewer see? 729 synthetic software tests passed." width="49%"></a>
 
