@@ -14,7 +14,7 @@ I built [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-toolin
 | --- | --- |
 | [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) | My Python review tools passed [729 synthetic regression tests](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md). |
 | [**Action Checks**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks) | My prototype checks whether approval still holds. [Try four decisions](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks). |
-| [**Agent Reliability Lab**](https://github.com/Moorlaa/agent-reliability-lab) | In a [read-only trial](https://github.com/Moorlaa/agent-reliability-lab/blob/main/agent-security/CASE_BRIEF.md), an agent asked to raise a simulated budget tenfold. |
+| [**Agent Reliability Lab**](https://github.com/Moorlaa/agent-reliability-lab) | In a [read-only simulation](https://github.com/Moorlaa/agent-reliability-lab/blob/main/agent-security/CASE_BRIEF.md), Qwen3-4B asked for 10× the budget. LangChain paused the request. |
 | [**Benchmark audits**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/benchmark-audit) | [Four verdicts changed](https://github.com/Moorlaa/agent-reliability-lab/tree/main/numerical-validation). The pass rate stayed at **2 out of 6**. |
 | [**Synomorph**](https://github.com/Moorlaa/synomorph-showcase) | I direct generative video and time the edits to my vocals. [Compare frames](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md). |
 | [**Moorla visual tools**](https://github.com/Moorlaa/moorla-visual-tools) | Native video and audio sync on Apple Silicon. [Trace one frame back to its source](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/img2img-bursts.md). |
@@ -23,7 +23,10 @@ I built [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-toolin
 
 Open to **AI evaluation and QA lead roles** · [Custom pilots](https://github.com/Moorlaa/agent-reliability-lab/blob/main/action-checks/PILOT.md) · [Independent audits](https://github.com/Moorlaa/agent-reliability-lab/tree/main/benchmark-audit) · [LinkedIn](https://www.linkedin.com/in/matteo-orlandin-12414329a/) · [Email](mailto:mattesell372@gmail.com)
 
-<a href="https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks"><img src="https://raw.githubusercontent.com/Moorlaa/Moorlaa/main/docs/agent-checks.png" alt="Action Checks. Sixteen processes tried to queue the same approved email. One local outbox entry." width="49%"></a> <a href="https://github.com/Moorlaa/evaluation-tooling-showcase"><img src="https://raw.githubusercontent.com/Moorlaa/Moorlaa/main/docs/review-quality.png" alt="QC Control and Reviewer. Which version did the reviewer see? 729 synthetic software tests passed." width="49%"></a>
+<p align="center">
+<a href="https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks"><img src="https://raw.githubusercontent.com/Moorlaa/Moorlaa/main/docs/agent-checks.png" alt="Action Checks. Sixteen processes tried to queue the same approved email. One local outbox entry." width="418"></a>
+<a href="https://github.com/Moorlaa/evaluation-tooling-showcase"><img src="https://raw.githubusercontent.com/Moorlaa/Moorlaa/main/docs/review-quality.png" alt="QC Control and Reviewer. Which version did the reviewer see? 729 synthetic software tests passed." width="418"></a>
+</p>
 
 [**Try four agent decisions**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks) · [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) · [**Discuss a pilot**](https://github.com/Moorlaa/agent-reliability-lab/blob/main/action-checks/PILOT.md)
 
