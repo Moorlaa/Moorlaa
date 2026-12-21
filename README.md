@@ -8,12 +8,22 @@
 </p>
 
 As an **Outlier L10 Super Reviewer**, I handle **final QC and fixes before delivery** and **1:1 contributor calibration**.<br>
-In my [**AI agent benchmark**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#when-the-answer-key-rejects-a-correct-edit), two runs of the same model chose different video edits. Both were right. Only one of three graders accepted both and caught the errors I introduced.<br>
+I built a [**video sync benchmark**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#when-the-answer-key-rejects-a-correct-edit) with synthetic data. Only one of three graders accepted both valid AI reports and caught both errors I introduced.
+
+<p>
+<a href="https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#when-the-answer-key-rejects-a-correct-edit">
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/Moorlaa/agent-reliability-lab/main/sync-benchmark/figures/overview-small.png">
+  <img src="https://raw.githubusercontent.com/Moorlaa/agent-reliability-lab/main/sync-benchmark/figures/overview.png" width="100%" alt="AI agent benchmark. Of two valid reports and two altered copies, a single key accepted one valid report and caught both errors. Field checks accepted both valid reports and missed both errors. Checking the edit with its evidence got all four right. Read the study.">
+</picture>
+</a>
+</p>
+
 I built [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) to flag files that change after review but still look approved. [**Portfolio slides**](https://github.com/Moorlaa/Moorlaa/blob/main/docs/Selected-Work.pdf)
 
 | Project | What I built or tested |
 | --- | --- |
-| [**AI agent benchmark**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#when-the-answer-key-rejects-a-correct-edit) | [Task design](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark/task), [rubric](https://github.com/Moorlaa/agent-reliability-lab/blob/main/sync-benchmark/RUBRIC.md) and [two real agent runs](https://github.com/Moorlaa/agent-reliability-lab/blob/main/sync-benchmark/records/conditions.md). [Replay all 625 shift combinations](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#replay-the-grading). |
+| [**AI agent benchmark**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#when-the-answer-key-rejects-a-correct-edit) | [Review one edit](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#try-the-review) · [Task and rubric](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#how-i-built-the-benchmark) · [Check the results](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#replay-the-grading) |
 | [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) | My Python review tools passed [729 synthetic regression tests](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md). |
 | [**Action Checks**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks) | My prototype checks whether approval still holds. [Try four decisions](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks). |
 | [**Agent Reliability Lab**](https://github.com/Moorlaa/agent-reliability-lab) | In a [read-only simulation](https://github.com/Moorlaa/agent-reliability-lab/blob/main/agent-security/CASE_BRIEF.md), Qwen3-4B asked for 10× the budget. LangChain paused the request. |
