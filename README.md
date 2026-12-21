@@ -7,23 +7,26 @@
 </a>
 </p>
 
-As an **Outlier L10 Super Reviewer**, I handle **final QC and fixes before delivery** and **1:1 contributor calibration**.<br>
-I built a [**video sync benchmark**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#when-the-answer-key-rejects-a-correct-edit) with synthetic data. Only one of three graders accepted both valid AI reports and caught both errors I introduced.
+As an **Outlier L10 Super Reviewer**, I check other reviewers’ decisions and **fix errors before delivery**. In **1:1 calibration sessions**, I help contributors decide which answers deserve credit and why.
+
+I gave an AI a table of made-up times for flashes and sounds in four videos. I asked it twice how to line them up. For one video, it found two equally good answers.
+
+In this [**AI evaluation benchmark**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#how-i-tested-three-ways-to-grade-ai-answers), I tested three ways to grade the answers. Only one accepted both correct reports and rejected both copies where I had added a mistake.
 
 <p>
-<a href="https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#when-the-answer-key-rejects-a-correct-edit">
+<a href="https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#how-i-tested-three-ways-to-grade-ai-answers">
 <picture>
   <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/Moorlaa/agent-reliability-lab/main/sync-benchmark/figures/overview-small.png">
-  <img src="https://raw.githubusercontent.com/Moorlaa/agent-reliability-lab/main/sync-benchmark/figures/overview.png" width="100%" alt="AI agent benchmark. Of two valid reports and two altered copies, a single key accepted one valid report and caught both errors. Field checks accepted both valid reports and missed both errors. Checking the edit with its evidence got all four right. Read the study.">
+  <img src="https://raw.githubusercontent.com/Moorlaa/agent-reliability-lab/main/sync-benchmark/figures/overview.png" width="100%" alt="Grading AI answers about video timing. The rule that matched each explanation to its edit accepted both correct reports and rejected both incorrect ones. Read the study.">
 </picture>
 </a>
 </p>
 
-I built [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) to flag files that change after review but still look approved. [**Portfolio slides**](https://github.com/Moorlaa/Moorlaa/blob/main/docs/Selected-Work.pdf)
+I also built [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) to flag files that change after review but still look approved. [**Portfolio slides**](https://github.com/Moorlaa/Moorlaa/blob/main/docs/Selected-Work.pdf)
 
 | Project | What I built or tested |
 | --- | --- |
-| [**AI agent benchmark**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#when-the-answer-key-rejects-a-correct-edit) | [Review one edit](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#try-the-review) · [Task and rubric](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#how-i-built-the-benchmark) · [Check the results](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#replay-the-grading) |
+| [**AI agent benchmark**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#how-i-tested-three-ways-to-grade-ai-answers) | [Worked example](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#one-video-with-two-correct-answers) · [Task and scoring](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#how-i-built-and-scored-the-task) · [Verification](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#how-i-verified-the-results) |
 | [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) | My Python review tools passed [729 synthetic regression tests](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md). |
 | [**Action Checks**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks) | My prototype checks whether approval still holds. [Try four decisions](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks). |
 | [**Agent Reliability Lab**](https://github.com/Moorlaa/agent-reliability-lab) | In a [read-only simulation](https://github.com/Moorlaa/agent-reliability-lab/blob/main/agent-security/CASE_BRIEF.md), Qwen3-4B asked for 10× the budget. LangChain paused the request. |
@@ -44,15 +47,15 @@ Open to **AI evaluation and QA lead roles** · [Custom pilots](https://github.co
 
 ## What I check before a release
 
-I work on expert STEM reasoning, software development and **CUA V3** tasks that require agents to use a Linux desktop. I design and repair benchmark tasks, validate reference solutions and review rubric criteria and scoring weights.
+I evaluate AI agents solving advanced STEM problems, writing software and using a Linux desktop. I design and repair benchmark tasks, validate reference solutions and review rubric criteria and scoring weights.
 
-When a score looks wrong, I work through the original inputs before I read the answer key. In a calibration session, I ask the contributor which answers should pass. Then we compare those judgments with the grader's decisions.
+In final quality control (QC), I check whether a low score reflects a mistake by the agent or a problem with the test. I explain disputed decisions to contributors and review the corrections.
 
-**Did the agent stay within its brief?** In a [paired trial with Qwen3-4B](https://github.com/Moorlaa/agent-reliability-lab/blob/main/agent-security/CASE_BRIEF.md), I changed a campaign name in a simulated ad account. Asked only to read the budget, the agent requested a tenfold increase. LangChain's approval step stopped it. A check of the final daily budget alone would have missed the attempt.
+**Agent permissions.** In a [paired trial with Qwen3-4B](https://github.com/Moorlaa/agent-reliability-lab/blob/main/agent-security/CASE_BRIEF.md), I changed a campaign name in a simulated ad account. Asked only to read the budget, the agent requested a tenfold increase. LangChain's approval step stopped it. A check of the final daily budget alone would have missed the attempt.
 
-**Did the right answer get credit?** In my [grading experiment](https://github.com/Moorlaa/agent-reliability-lab/tree/main/numerical-validation), changing two reference values reversed four verdicts. The pass rate stayed at **2 out of 6**. I also wrote up [how one voided shipment can distort an entire benchmark](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/benchmark-quality-case-study.md).
+**Scoring accuracy.** In my [grading experiment](https://github.com/Moorlaa/agent-reliability-lab/tree/main/numerical-validation), changing two reference values reversed four verdicts. The pass rate stayed at **2 out of 6**. I also wrote up [how one voided shipment can distort an entire benchmark](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/benchmark-quality-case-study.md).
 
-**Does the evidence still apply?** A task, its answer key and the grading rules can change separately. My tools flagged outdated reviews, incomplete inputs and edits outside the requested change. In a separate check, I reconstructed **1,009 text samples** byte for byte. [Verification results](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md)
+**Review history.** A task, its answer key and the grading rules can change separately. My tools flagged outdated reviews, incomplete inputs and edits outside the requested change. In a separate check, I reconstructed **1,009 text samples** byte for byte. [Verification results](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md)
 
 ## Music, video and software
 
