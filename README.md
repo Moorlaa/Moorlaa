@@ -7,15 +7,15 @@
 </a>
 </p>
 
-As an **Outlier L10 Super Reviewer**, I check other reviewers’ decisions and fix errors in AI evaluations during **final quality control before delivery**. In **1:1 calibration sessions**, I work with contributors to resolve disputed scores and explain which answers deserve credit.
+As an **Outlier L10 Super Reviewer**, I check other reviewers’ decisions and fix AI evaluation errors during **final quality control before delivery**. In **1:1 calibration sessions**, I help contributors resolve disputed scores.
 
 ## [How I tested three ways to grade AI answers](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#how-i-tested-three-ways-to-grade-ai-answers)
 
-I write, sing and produce as **Moorla**. I turned a music video editing problem into an AI test. In this test you can only move the whole picture. Line up one flash with a drum hit and the other flashes move too. Which edit works best?
+I write, sing and produce as **Moorla**. For this AI test, I used a music video problem. Move the picture to line up one flash with a drum hit and every other flash moves too.
 
-I gave an AI timing data for four fictional videos. In two runs it chose different edits for one video. **Both kept the largest gap to 24 milliseconds.** In one edit, the voice and the drop (when the main beat comes in) were furthest from their flashes. In the other, it was the kick drum.
+I gave an AI timing data for four fictional videos. On one video it found two equally good edits in two runs. **Both had a maximum gap of 24 milliseconds**, but different sounds caused it.
 
-I swapped the sound names between the reports to make two incorrect copies. Only one of the three grading rules accepted both originals and caught both mistakes. It checked whether the sounds named in each report matched the edit.
+I swapped those sound names to make two incorrect copies. Only one grading rule accepted both originals and caught both mistakes.
 
 <p>
 <a href="https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#how-i-tested-three-ways-to-grade-ai-answers">
@@ -69,7 +69,7 @@ I built [Synomorph](https://github.com/Moorlaa/synomorph-showcase) to direct gen
 
 | Generated footage | After my visual treatment |
 | --- | --- |
-| [![Source landscape with two planets](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg)](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md) | [![Processed landscape with towers on the horizon](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg)](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md) |
+| [<img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg" alt="Source landscape with two planets" width="390">](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md) | [<img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg" alt="Processed landscape with towers on the horizon" width="390">](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md) |
 
 [**Watch three edits with sound**](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md) · [Native Apple Silicon comparison](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/img2img-bursts.md) · [Local inference measurements](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/apple-silicon-profiling.md)
 
