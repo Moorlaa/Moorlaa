@@ -9,6 +9,12 @@
 
 As an **Outlier L10 Super Reviewer**, I check other reviewers’ decisions and fix AI evaluation errors during **final quality control before delivery**. In **1:1 calibration sessions**, I help contributors resolve disputed scores.
 
+## [Why I’d send two AI reports back](https://github.com/Moorlaa/agent-reliability-lab/tree/main/heat-benchmark)
+
+I turned a heat transfer problem from my engineering studies into a test for AI agents. All four runs chose the right furnace cycle. **Only two cited the drawing in the input table to show which surfaces received heat.** An insulated surface has an area too. I’d keep the calculations and ask for the missing citations.
+
+[**Try the review on Hugging Face**](https://huggingface.co/spaces/moorla/heat-transfer-benchmark) · [See the results and the check on my answer key](https://github.com/Moorlaa/agent-reliability-lab/tree/main/heat-benchmark)
+
 ## [How I tested three ways to grade AI answers](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#how-i-tested-three-ways-to-grade-ai-answers)
 
 I write, sing and produce as **Moorla**. For this AI test, I used a music video problem. Move the picture to line up one flash with a drum hit and every other flash moves too.
@@ -32,6 +38,7 @@ I swapped those sound names to make two incorrect copies. Only one grading rule 
 
 | Project | What I built or tested |
 | --- | --- |
+| [**Heat transfer benchmark**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/heat-benchmark) | I checked four AI reports against their Octave projects and tested the grader with deliberately altered tables. [Try the review](https://huggingface.co/spaces/moorla/heat-transfer-benchmark). |
 | [**AI evaluation benchmark**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#how-i-tested-three-ways-to-grade-ai-answers) | I wrote the task and checked all five possible edits for each video. [See the scoring comparison](https://github.com/Moorlaa/agent-reliability-lab/tree/main/sync-benchmark#results-for-the-three-grading-rules). |
 | [**QC Control & Reviewer**](https://github.com/Moorlaa/evaluation-tooling-showcase) | My Python tools flag reports edited after sign-off, even when the filename stays the same. [729 synthetic tests passed across four Python packages](https://github.com/Moorlaa/evaluation-tooling-showcase/blob/main/VERIFICATION.md). |
 | [**Action Checks**](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks) | A new person joins an approved mailing list. Can the agent still send the quote? [Try four decisions](https://github.com/Moorlaa/agent-reliability-lab/tree/main/action-checks). |
@@ -42,7 +49,7 @@ I swapped those sound names to make two incorrect copies. Only one grading rule 
 | [**Audio tools**](https://github.com/Moorlaa/audio-tools) | I built ten apps and plugins for writing, recording and mixing, including one that turns my singing into editable notes. [Plugin tests](https://github.com/Moorlaa/audio-tools/blob/main/VERIFICATION.md). |
 | [**Serenify**](https://github.com/Moorlaa/serenifyapp) | In a student team, I [integrated Gemini](https://github.com/Moorlaa/serenifyapp#my-contribution) so the listener could choose which words appeared in a musical scene. |
 
-Open to **AI evaluation and QA lead roles** · [Custom pilots](https://github.com/Moorlaa/agent-reliability-lab/blob/main/action-checks/PILOT.md) · [Independent audits](https://github.com/Moorlaa/agent-reliability-lab/tree/main/benchmark-audit) · [LinkedIn](https://www.linkedin.com/in/matteo-orlandin-12414329a/) · [Email](mailto:mattesell372@gmail.com)
+Open to **AI evaluation and QA lead roles** · [Custom pilots](https://github.com/Moorlaa/agent-reliability-lab/blob/main/action-checks/PILOT.md) · [Independent audits](https://github.com/Moorlaa/agent-reliability-lab/tree/main/benchmark-audit) · [LinkedIn](https://www.linkedin.com/in/matteo-orlandin-12414329a/)
 
 ## What I check before a release
 
