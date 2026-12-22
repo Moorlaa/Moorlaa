@@ -9,6 +9,8 @@
 
 As an **Outlier L10 Super Reviewer**, I check other reviewers’ decisions and fix AI evaluation errors during **final quality control before delivery**. In **1:1 calibration sessions**, I help contributors resolve disputed scores.
 
+I’m available for **remote contracts** [auditing AI benchmarks and graders](https://github.com/Moorlaa/agent-reliability-lab/tree/main/benchmark-audit). If your reviewers and your grader disagree, I can check the disputed answers against the source material and write a regression test. [Run the example](https://github.com/Moorlaa/agent-reliability-lab/tree/main/numerical-validation#2-a-correct-looking-score-can-hide-a-bad-reference).
+
 ## [Why I’d send two AI reports back](https://github.com/Moorlaa/agent-reliability-lab/tree/main/heat-benchmark)
 
 I turned a heat transfer problem from my engineering studies into a test for AI agents. All four runs chose the right furnace cycle. **Only two cited the drawing in the input table to show which surfaces received heat.** An insulated surface has an area too. I’d keep the calculations and ask for the missing citations.
